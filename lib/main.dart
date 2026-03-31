@@ -9,7 +9,7 @@ Future<void> main() async {
 
   await Supabase.initialize(
     url: 'https://iylpdhuiicxwclzdlbpv.supabase.co',
-    anonKey: 'sb_publishable_30NdKJ4WKlXUmOFhkObKzg_wPNTU941', // ⚠️ replace with real key
+    anonKey: 'sb_publishable_30NdKJ4WKlXUmOFhkObKzg_wPNTU941', 
   );
 
   runApp(MyApp());
